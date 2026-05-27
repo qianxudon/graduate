@@ -1,0 +1,6 @@
+{
+  "component": true,
+  "usingComponents": {
+    "evan-icons": "/components/evan-icons/evan-icons"
+  }
+}

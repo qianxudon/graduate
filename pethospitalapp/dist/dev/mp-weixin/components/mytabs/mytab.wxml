@@ -1,0 +1,1 @@
+<view hidden="{{!(show)}}" class="mytab data-v-2427b3ff"><slot></slot></view>

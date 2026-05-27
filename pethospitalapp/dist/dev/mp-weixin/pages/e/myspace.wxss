@@ -1,0 +1,68 @@
+
+.myspace-hd.data-v-800859f2{
+    height:120px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.login-wrap.data-v-800859f2 {
+    background-color: $bkColor;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.p1.data-v-800859f2{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.p2.data-v-800859f2{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+.p2 .jifen.data-v-800859f2{
+    color: #ff3333;
+    font-weight: 600;
+}
+.avatar-wrap.data-v-800859f2 {
+    width: 148rpx;
+    height: 148rpx;
+    border: 4rpx rgba(255, 255, 255, 0.8) solid;
+    border-radius: 74rpx;
+    overflow: hidden;
+    margin-left: 36rpx;
+    display: inline-block;
+}
+.avatar-wrap .image.data-v-800859f2 {
+    width: 100%;
+}
+.other-wrap.data-v-800859f2 {
+    display: inline-block;
+    font-size: 24rpx;
+    padding-top: 25rpx;
+    padding-left: 15rpx;
+    vertical-align: top;
+}
+.chatat.data-v-800859f2{
+    width: 80px;
+    height: 18px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-left: 11px;
+    background:#0A98D5;
+}
+
+

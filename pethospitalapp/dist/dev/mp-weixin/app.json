@@ -1,0 +1,72 @@
+{
+  "pages": [
+    "pages/e/index",
+    "pages/e/huiyuan/index",
+    "pages/e/lanmuinfo",
+    "pages/e/xinxiinfo",
+    "pages/e/login",
+    "pages/e/register",
+    "pages/e/commentadd",
+    "pages/e/myspace",
+    "pages/e/search",
+    "pages/e/doctorlist",
+    "pages/e/doctorinfo",
+    "pages/e/sysconfiginfo",
+    "pages/e/AIRecommend",
+    "pages/e/ghres",
+    "pages/e/huiyuan/setting",
+    "pages/e/huiyuan/modifypw",
+    "pages/e/huiyuan/modifyinfo",
+    "pages/e/huiyuan/accountinfo",
+    "pages/e/huiyuan/modifyphoto",
+    "pages/e/huiyuan/chongzhi",
+    "pages/e/huiyuan/leavewordmanager",
+    "pages/e/huiyuan/leavewordadd",
+    "pages/e/huiyuan/guahaomanager",
+    "pages/e/huiyuan/guahaodetails",
+    "pages/e/huiyuan/ghpayment",
+    "pages/e/huiyuan/yue",
+    "pages/e/huiyuan/ordermanager",
+    "pages/e/huiyuan/orderpay",
+    "pages/e/huiyuan/cancelorder"
+  ],
+  "subPackages": [],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "社区宠物医院小程序",
+    "navigationBarBackgroundColor": "#ffa66a",
+    "backgroundColor": "#F8F8F8",
+    "onReachBottomDistance": 100
+  },
+  "tabBar": {
+    "selectedColor": "#b50e03",
+    "color": "#ccc",
+    "list": [
+      {
+        "pagePath": "pages/e/index",
+        "text": "首页",
+        "iconPath": "static/images/chongshou.png",
+        "selectedIconPath": "static/images/chongshou.png"
+      },
+      {
+        "pagePath": "pages/e/AIRecommend",
+        "text": "AI问诊",
+        "iconPath": "static/images/jiq.png",
+        "selectedIconPath": "static/images/jiq.png"
+      },
+      {
+        "pagePath": "pages/e/doctorlist",
+        "text": "宠物医院服务",
+        "iconPath": "static/images/chongyi.png",
+        "selectedIconPath": "static/images/chongyi.png"
+      },
+      {
+        "pagePath": "pages/e/huiyuan/index",
+        "text": "我的",
+        "iconPath": "static/images/gren.png",
+        "selectedIconPath": "static/images/gren.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

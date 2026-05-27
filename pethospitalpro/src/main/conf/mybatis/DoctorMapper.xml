@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.daowen.mapper.DoctorMapper">
+
+
+    <select id="getEntityPlus" resultType="doctor" parameterType="map">
+        select d.*,
+        ks.name as ksname,
+        l.name as zcname,
+        l.price as ghprice
+        <if test="xcx != null and (xcx == 1 or xcx == '1')">
+            ,sd.zbdate,sd.id as zbid
+        </if>
+        from doctor d
+        left join keshi ks
+        on ks.id=d.ksid
+        left join prolevel l
+        on l.id=d.zcid
+        <if test="xcx != null and (xcx == 1 or xcx == '1')">
+            INNER JOIN scheduling sd ON d.id = sd.doctid
+            AND sd.zbdate is NOT null
+            AND DATE_FORMAT(sd.zbdate,'%Y-%m-%d') = DATE_FORMAT(NOW(),'%Y-%m-%d')
+        </if>
+        where 1=1
+        <if test="gno!=null">
+            and d.gno=#{gno}
+        </if>
+        <if test="name!=null">
+            and d.name like '%${name}%'
+        </if>
+        <if test="hospid!=null">
+            and d.hospid=#{hospid}
+        </if>
+        <if test="ksid!=null">
+            and d.ksid=#{ksid}
+        </if>
+        <if test="xcx != null and (xcx == 1 or xcx == '1')">
+            GROUP BY d.id
+        </if>
+    </select>
+
+    <select id="loadPlus" resultType="doctor" parameterType="map">
+        select d.*,
+        ks.name as ksname,
+        l.name as zcname,
+        l.price as ghprice
+        <if test="xcx != null and (xcx == 1 or xcx == '1')">
+            ,sd.zbdate,sd.id as zbid
+        </if>
+        from doctor d
+        left join keshi ks
+        on ks.id=d.ksid
+        left join prolevel l
+        on l.id=d.zcid
+        <if test="xcx != null and (xcx == 1 or xcx == '1')">
+            INNER JOIN scheduling sd ON d.id = sd.doctid
+            AND sd.zbdate is NOT null
+            AND DATE_FORMAT(sd.zbdate,'%Y-%m-%d') = DATE_FORMAT(NOW(),'%Y-%m-%d')
+        </if>
+        where 1=1
+        <if test="id!=null">
+            and d.id=#{id}
+        </if>
+    </select>
+
+
+</mapper>

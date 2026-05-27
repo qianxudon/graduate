@@ -1,0 +1,21 @@
+
+.account-wrapper.data-v-ec0a4ba8 {
+  width: 100%;
+  background-color: #ffa66a;
+  height: 400rpx;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  flex-direction: column;
+  border-top: 2px solid #101212;
+}
+.account-wrapper .my.data-v-ec0a4ba8 {
+  color: #fff;
+  font-size: 30rpx;
+}
+.account-wrapper .unit.data-v-ec0a4ba8 {
+  font-size: 42rpx;
+  color: #fff;
+}
+

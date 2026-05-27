@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd" >
+<mapper namespace="com.daowen.mapper.SchedulingMapper">
+
+
+      <select id="getEntityPlus"   resultType="com.daowen.entity.Scheduling">
+                 select  p.*,
+                   d.gno as gno,
+                   d.name as doctname,
+                   k.name as ksname
+                  from  scheduling p
+                  left join doctor d
+                  on d.id=p.doctid
+                  left join keshi k
+                  on k.id=d.ksid
+                 where  1=1
+                 <if test="zbdate!=null and zbdate!= ''">
+                     and p.zbdate='${zbdate}'
+                 </if>
+                  <if test="zbmonth!=null">
+                      and  DATE_FORMAT(p.zbdate, '%Y-%m')=#{zbmonth}
+                  </if>
+                 <if test="doctid!=null">
+                     and p.doctid=#{doctid}
+                 </if>
+                 <if test="ksid!=null and ksid!=-1 and ksid!=''">
+                     and d.ksid=#{ksid}
+                 </if>
+                 <if test="order!=null">
+                     ${order}
+                 </if>
+
+      </select>
+
+
+      
+       <select id="loadPlus"   resultType="com.daowen.entity.Scheduling">
+                 select  p.*,
+                   d.gno as gno,
+                   d.name as doctname
+                  from  scheduling p
+                  left join doctor d
+                  on d.id=p.doctid
+                 where  p.id=#{id}
+      </select>
+      
+
+
+</mapper>
+
+

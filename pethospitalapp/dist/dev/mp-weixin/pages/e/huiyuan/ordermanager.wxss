@@ -1,0 +1,130 @@
+
+page.data-v-e9847668 {
+  height: 100%;
+  background: #f7f4f4;
+}
+.no-order.data-v-e9847668 {
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  background-color: #f2f2f2;
+  box-sizing: border-box;
+  padding-top: 88rpx;
+}
+.no-order .no-order-img.data-v-e9847668 {
+  width: 220rpx;
+  height: 220rpx;
+  margin-bottom: -10rpx;
+  margin-top: 30%;
+}
+.no-order .text.data-v-e9847668 {
+  font-size: 28rpx;
+  color: #999;
+  text-align: center;
+}
+.navbar.data-v-e9847668{
+  height: 50px;
+  line-height: 50px;
+  width: 100%;
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  background: #000;
+}
+.navbar .title.data-v-e9847668{
+  color: #fff;
+  font-size: 1.2em;
+  text-align: center;
+  font-weight: 100;
+}
+.order-list.data-v-e9847668{
+   padding: 0px;
+   margin-bottom: 50px;
+}
+.order-list .hd.data-v-e9847668{
+    height: 50px;
+    line-height: 50px;
+    background: #fff;
+    display: flex;
+}
+.order-list .hd .item.data-v-e9847668{
+    width: 20%;
+    text-align: center;
+
+    font-size: 0.9em;
+}
+.order-list .hd .item .active.data-v-e9847668{
+     color: #000;
+     border-bottom: 1px solid #000;
+     font-weight: 600;
+}
+.order-list .bd .item.data-v-e9847668{
+    background: #fff;
+    padding: 10px 10px;
+    margin-top: 10px;
+    position: relative;
+}
+.order-list .bd .item .text-row.data-v-e9847668{
+      font-size: 0.9em;
+      color: #B1ACAC;
+      display: flex;
+      justify-content:space-between;
+}
+.order-list .bd .item .text-row .ddno.data-v-e9847668{
+    padding-left: 20px;
+}
+.order-list .bd .item .text-row .state.data-v-e9847668{
+     color: orangered;
+}
+.order-list .bd .item .good.data-v-e9847668{
+   position: relative;
+   padding: 15px 0;
+   display: flex;
+}
+.order-list .bd .item .good .img-ar.data-v-e9847668{
+    width:40%;
+}
+.order-list .bd .item .good .img-ar image.data-v-e9847668 {
+    width: 100%;
+    height: 118px;
+}
+.order-list .bd .item .good .f2.data-v-e9847668{
+    width: 43%;
+    font-size: 0.9em;
+    color: #000;
+    padding-left:12px ;
+}
+.order-list .bd .item .good .f2 .oldprice.data-v-e9847668{
+   text-decoration: line-through;
+   margin-top:12px ;
+}
+.order-list .bd .item .good .f2 .price.data-v-e9847668{
+    margin-top:12px ;
+    color: orangered;
+    font-size: 1.2em;
+}
+.order-list .bd .item .good .f3.data-v-e9847668{
+   width: 27%;
+   text-align: center;
+}
+.order-list .bd .item .good .f3 .totalfee.data-v-e9847668{
+  font-size: 1.2em;
+  margin-top: 2em;
+  font-weight: 600;
+}
+.order-list .bd .item .good .toolbar.data-v-e9847668, .order-list .bd .item .toolbar.data-v-e9847668{
+
+    position: absolute;
+    bottom: 8px;
+    right: 10px;
+    display: flex;
+    justify-content:flex-end;
+}
+.order-list .bd .item .good .toolbar .t-btn.data-v-e9847668, .order-list .bd .item  .toolbar .t-btn.data-v-e9847668{
+     padding: 3px 0;
+     font-size: 12px;
+     width: 70px;
+     margin-left: 22px;
+}
+
+

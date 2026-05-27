@@ -1,0 +1,26 @@
+
+page.data-v-0b2cd556{
+  background-color: #fff;
+  height: 100%;
+}
+.uni-list-cell.data-v-0b2cd556 {
+  justify-content: flex-start
+}
+.row-wrap.data-v-0b2cd556{
+  padding:12px 15px;
+  border-bottom: 1px solid #74797b14;
+}
+.row-wrap>.title.data-v-0b2cd556{
+  margin: 0;
+  font-weight: 400;
+  font-size: 14px;
+  color: #9E9E9E;
+  padding:12rpx;
+}
+.row-wrap >.body.data-v-0b2cd556{
+  margin-top:24rpx;
+}
+.common-radio.data-v-0b2cd556{
+  margin-bottom: 18px;
+}
+

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+
+<mapper namespace="com.daowen.mapper.GuahaoMapper">
+
+
+    <select id="getEntityPlus"   resultType="guahao">
+                 select  g.*,
+                    d.name as doctorname,
+                    d.gno as  gno,
+                    h.name as hyname,
+                    h.accountname as hyaccount,
+                    k.name as ksname
+
+                  from  guahao g
+                 left join huiyuan h
+                 on g.hyid=h.id
+                 left join doctor d
+                 on d.id=g.doctorid
+                 left join keshi k
+                 on k.id=g.ksid
+                 where  1=1
+                 <if test="ddno!=null">
+                     and g.ddno like '%${ddno}%'
+                 </if>
+                 <if test="hyid!=null">
+                     and g.hyid=#{hyid}
+                 </if>
+                 <if test="doctorid!=null">
+                     and g.doctorid=#{doctorid}
+                 </if>
+                 <if test="state!=null">
+                     and g.state=#{state}
+                 </if>
+      </select>
+
+    <select id="loadPlus"   resultType="guahao">
+                 select  g.*,
+                    d.name as doctorname,
+                    d.gno as  gno,
+                    h.name as hyname,
+                    h.accountname as hyaccount,
+                    k.name as ksname
+
+                  from  guahao g
+                 left join huiyuan h
+                 on g.hyid=h.id
+                 left join doctor d
+                 on d.id=g.doctorid
+                 left join keshi k
+                 on k.id=g.ksid
+                 where  g.id=#{id}
+      </select>
+
+    <select id="getOperationHy" resultType="huiyuan" parameterType="map">
+
+            select h.*  from  guahao  g
+            left join huiyuan h
+            on h.accountname=g.hyaccount
+            left join doctor d
+            on d.gno=g.gno
+            where 1=1
+            <if test="gno!=null">
+                and g.gno=#{gno}
+            </if>
+
+    </select>
+
+    <select id="c1" resultType="com.daowen.vo.StatisticsVO" >
+
+        SELECT
+            g.doctorid, d.`name` AS typeName, SUM(g.fee) as typeValue
+        FROM
+            guahao g
+                LEFT JOIN doctor d ON g.doctorid = d.id
+        GROUP BY g.doctorid
+
+    </select>
+
+    <select id="c2" resultType="com.daowen.vo.StatisticsVO" >
+
+        SELECT
+            g.hyid, d.`name` AS typeName, SUM(g.fee) as typeValue
+        FROM
+            guahao g
+                LEFT JOIN huiyuan d ON g.hyid = d.id
+        GROUP BY g.hyid
+
+    </select>
+
+</mapper>

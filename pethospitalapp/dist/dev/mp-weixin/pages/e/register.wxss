@@ -1,0 +1,16 @@
+
+page.data-v-17851bc6{
+    height: 100%;
+    background-color: #fff;
+}
+.wrap.data-v-17851bc6 {
+    height: 100%;
+
+    padding:8px 20px;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+
+
+

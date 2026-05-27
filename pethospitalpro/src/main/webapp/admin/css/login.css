@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body,
+.container,
+.wrap {
+    width: 100%;
+    height: 100%;
+}
+
+em {
+    font-style: normal;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #000;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+    border-right: 1px solid #000;
+}
+
+.clear {
+    clear: both;
+}
+
+header,
+footer,
+section {
+    width: 1300px;
+    margin: 0 auto;
+}
+
+header,
+footer {
+    height: 100px;
+}
+
+
+/*头部样式*/
+
+header em {
+    font-size: 50px;
+    height: 100px;
+    line-height: 100px;
+}
+
+header span {
+    font-size: 22px;
+    margin-left: 20px;
+}
+
+.page-bd {
+    width: 100%;
+    height: 600px;
+    background-color: #00a0e9;
+    position: relative;
+}
+
+section {
+    height: 600px;
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+
+/*表单的样式*/
+
+.login-box {
+    width: 400px;
+    height: 450px;
+    position: absolute;
+    top: 70px;
+    right: 100px;
+    background-color: #fff9;
+    border-radius: 15px;
+    z-index: 8;
+}
+
+.carousel-con{
+    z-index:1;
+    width: 100%;
+    height: 100%;
+
+}
+.carousel-inner {
+    width:100%;
+    /*height:580px;*/
+}
+.carousel-inner img{
+    width:100%;
+    height:600px !important;
+}
+
+
+
+.form {
+    width: 300px;
+    margin: 0 auto;
+}
+
+.form-row {
+    position: relative;
+    margin-top: 10px;
+}
+
+.form-row .input {
+    padding-left: 50px;
+    width: 250px;
+    height: 40px;
+    border: 1px solid #47414133;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.82);
+    outline: none;
+}
+
+.form-row i {
+    width: 30px;
+    height: 30px;
+    display: inline-block;
+    position: absolute;
+}
+
+.el-carousel__item{
+    width: 100%;
+
+}
+.el-carousel__item a{
+    width: 100%;
+    display: inline-block;
+}
+.el-carousel__item .image {
+    width: 100%;
+    min-height: 600px;
+}
+.el-carousel__item:nth-child(2n) {
+    background-color: #99a9bf;
+}
+.el-carousel__item:nth-child(2n+1) {
+    background-color: #d3dce6;
+}
+
+.name i {
+    background-image: url("../images/user1.png");
+    background-repeat: no-repeat;
+    left: 10px;
+    top: 27px;
+}
+
+.name i:hover {
+    background-image: url("../images/user2.png");
+}
+
+.password i {
+    background-image: url("../images/password1.png");
+    background-repeat: no-repeat;
+    left: 10px;
+    top: 29px;
+}
+
+button {
+    background-color: #a94442;
+    border: none;
+    width: 100%;
+    height: 40px;
+    letter-spacing: 3px;
+    font-size: 20px;
+    margin-top: 35px;
+    border-radius: 10px;
+    color: #fff;
+    outline: none;
+}
+
+.remember {
+    width: 170px;
+}
+
+.remember input {
+    width: 24px;
+    height: 24px;
+    background-image: url("../images/rememberPassword1.png");
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -o-appearance: none;
+    padding-left: 0px;
+    border-radius: 0px;
+    background-color: rgba(0, 0, 0, 0);
+    border: none;
+    vertical-align: middle;
+    margin-right: 5px;
+    margin-top: 0px;
+}
+
+.remember input:checked {
+    background-image: url("../images/rememberPassword2.png");
+}
+
+.usertype{
+	padding:12px 20px;
+    width: 250px;
+
+    border: 1px solid #47414133;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.82);
+}
+.remember,
+.regist {
+    float: left;
+    font-size: 15px;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 20px;
+}
+
+.regist {
+    width: 130px;
+}
+
+.regist a {
+    color: red;
+}
+
+
+/*尾部样式*/
+
+footer {
+    margin-top: 15px;
+}
+
+footer ul {
+    width: 68%;
+    margin: 0 auto;
+}
+
+footer ul li {
+    width: 120px;
+    text-align: center;
+    font-size: 13px;
+    height: 15px;
+    line-height: 15px;
+}
+
+footer p {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 10px;
+}

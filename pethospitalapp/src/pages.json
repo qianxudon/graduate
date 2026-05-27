@@ -1,0 +1,113 @@
+{
+
+	"pages": [
+
+		{
+			"path": "pages/e/index"
+		},{
+			"path": "pages/e/huiyuan/index"
+		},{
+			"path": "pages/e/lanmuinfo"
+		},{
+			"path": "pages/e/xinxiinfo"
+		},{
+			"path":"pages/e/login"
+		},{
+			"path": "pages/e/register"
+		},{
+			"path": "pages/e/commentadd"
+		},{
+			"path": "pages/e/myspace"
+		},{
+			"path": "pages/e/search"
+		},{
+			"path": "pages/e/doctorlist"
+		},{
+			"path": "pages/e/doctorinfo"
+		},{
+			"path": "pages/e/sysconfiginfo"
+		},{
+			"path": "pages/e/AIRecommend"
+		},{
+			"path": "pages/e/ghres"
+		},{
+			"path": "pages/e/huiyuan/setting"
+		},{
+			"path": "pages/e/huiyuan/modifypw"
+		},{
+			"path": "pages/e/huiyuan/modifyinfo"
+		},{
+			"path": "pages/e/huiyuan/accountinfo"
+		},{
+			"path": "pages/e/huiyuan/modifyphoto"
+		},{
+			"path":"pages/e/huiyuan/chongzhi"
+		},{
+			"path": "pages/e/huiyuan/leavewordmanager"
+		},{
+			"path": "pages/e/huiyuan/leavewordadd"
+		},{
+			"path": "pages/e/huiyuan/guahaomanager"
+		},{
+			"path": "pages/e/huiyuan/guahaodetails"
+		},
+		{
+			"path": "pages/e/huiyuan/ghpayment"
+		},{
+			"path": "pages/e/huiyuan/yue"
+		},{
+			"path": "pages/e/huiyuan/ordermanager"
+		},{
+			"path": "pages/e/huiyuan/orderpay"
+		},{
+			"path": "pages/e/huiyuan/cancelorder"
+		}
+
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "white",
+		"navigationBarTitleText": "社区宠物医院小程序",
+		"navigationBarBackgroundColor": "#ffa66a",
+		"backgroundColor": "#F8F8F8",
+		"onReachBottomDistance":100
+	},
+	"tabBar": {
+		"selectedColor":"#b50e03",
+		"color":"#ccc",
+		"list": [
+
+			{
+				"pagePath": "pages/e/index",
+				"text": "首页",
+				"iconPath": "static/images/chongshou.png",
+				"selectedIconPath": "static/images/chongshou.png"
+			},{
+				"pagePath": "pages/e/AIRecommend",
+				"text": "AI问诊",
+				"iconPath": "static/images/jiq.png",
+				"selectedIconPath": "static/images/jiq.png"
+			},
+
+			{
+				"pagePath": "pages/e/doctorlist",
+				"text": "宠物医院服务",
+				"iconPath": "static/images/chongyi.png",
+				"selectedIconPath": "static/images/chongyi.png"
+			},
+
+			{
+				"pagePath": "pages/e/huiyuan/index",
+				"text": "我的",
+				"iconPath": "static/images/gren.png",
+				"selectedIconPath": "static/images/gren.png"
+			}
+
+		]
+	},
+	"easycom": {
+		"autoscan": true,
+		"custom": {
+			"^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+		}
+	}
+}

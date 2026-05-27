@@ -1,0 +1,31 @@
+
+page.data-v-2512f556{
+  background-color: #fff;
+}
+.login-wrap.data-v-2512f556{
+   background-color: #fff;
+   padding: 8px 12px;
+}
+.forgetpw-row.data-v-2512f556{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 10px;
+}
+.forgetpw-row .text.data-v-2512f556{
+   padding:0rpx 42rpx;
+}
+.wechat-icon.data-v-2512f556{
+
+  width: 30px;
+  height: 30px;
+  border: 1px solid seagreen;
+  border-radius: 50%;
+}
+.wechat-icon image.data-v-2512f556{
+  width: 30px;
+  height: 30px;
+}
+
+
+

@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "u-parse": "/components/u-parse/u-parse",
+    "comment": "/components/comment/comment"
+  }
+}
